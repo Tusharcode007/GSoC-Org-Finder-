@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-30T10:13:05.147Z",
+  "generatedAt": "2026-12-31T10:04:26.269Z",
   "totalIssues": 124,
   "totalOrgs": 55,
-  "totalLabels": 191,
+  "totalLabels": 192,
   "topOrganizations": [
-    "Oppia Foundation",
-    "Internet Archive",
-    "OpenELIS Global",
     "checkstyle",
-    "Graphite",
-    "Gemini CLI",
-    "German Center for Open Source AI",
-    "SageMath",
-    "AboutCode",
-    "Rizin"
+    "Oppia Foundation",
+    "LLVM Compiler Infrastructure",
+    "MetaCall",
+    "stdlib",
+    "OpenELIS Global",
+    "PEcAn Project",
+    "FreeCAD",
+    "The OpenROAD Initiative",
+    "Internet Archive"
   ]
 }

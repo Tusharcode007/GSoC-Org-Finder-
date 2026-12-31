@@ -1,9 +1,63 @@
 {
-  "updated_at": "2026-12-30T10:13:05.098Z",
+  "updated_at": "2026-12-31T10:04:26.220Z",
   "source_org_count": 183,
   "checked_org_count": 183,
   "total_issues": 124,
   "issues": [
+    {
+      "org": "checkstyle",
+      "github": "checkstyle/checkstyle",
+      "logo": "https://avatars.githubusercontent.com/checkstyle",
+      "title": "Replace multi-line string concatenations with text blocks for better readability",
+      "url": "https://github.com/checkstyle/checkstyle/issues/21417",
+      "repo": "checkstyle/checkstyle",
+      "labels": [
+        "approved",
+        "miscellaneous",
+        "good first issue"
+      ],
+      "comments": 193,
+      "created_at": "2026-08-31T18:15:21Z",
+      "updated_at": "2026-12-31T09:57:03Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Add tests to fully cover all branches of the backend code.",
+      "url": "https://github.com/oppia/oppia/issues/21308",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 325,
+      "created_at": "2024-11-20T12:43:35Z",
+      "updated_at": "2026-12-31T09:26:54Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Implement missing domain objects with full `validate()` function.",
+      "url": "https://github.com/oppia/oppia/issues/21970",
+      "repo": "oppia/oppia",
+      "labels": [
+        "backend",
+        "good first issue",
+        "enhancement",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 427,
+      "created_at": "2025-02-21T13:47:28Z",
+      "updated_at": "2026-12-31T08:05:39Z",
+      "language": null
+    },
     {
       "org": "Oppia Foundation",
       "github": "oppia/oppia",
@@ -17,9 +71,122 @@
         "Impact: High",
         "Work: Medium"
       ],
-      "comments": 215,
+      "comments": 223,
       "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-12-30T10:06:52Z",
+      "updated_at": "2026-12-31T08:05:36Z",
+      "language": null
+    },
+    {
+      "org": "LLVM Compiler Infrastructure",
+      "github": "llvm/llvm-project",
+      "logo": "https://avatars.githubusercontent.com/llvm",
+      "title": "[CIR] Implement missing X86 builtins",
+      "url": "https://github.com/llvm/llvm-project/issues/167765",
+      "repo": "llvm/llvm-project",
+      "labels": [
+        "good first issue",
+        "ClangIR"
+      ],
+      "comments": 122,
+      "created_at": "2025-11-12T21:45:53Z",
+      "updated_at": "2026-12-30T20:33:31Z",
+      "language": null
+    },
+    {
+      "org": "MetaCall",
+      "github": "metacall/core",
+      "logo": "https://avatars.githubusercontent.com/metacall",
+      "title": "Implement support for more platforms (specially in dynlink)",
+      "url": "https://github.com/metacall/core/issues/232",
+      "repo": "metacall/core",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "c/c++"
+      ],
+      "comments": 10,
+      "created_at": "2022-01-19T08:32:15Z",
+      "updated_at": "2026-12-30T20:07:39Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/misc/built_in_math_bugs.md",
+      "url": "https://github.com/stdlib-js/stdlib/issues/17026",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 5,
+      "created_at": "2026-12-01T02:18:24Z",
+      "updated_at": "2026-12-30T17:18:42Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "test(inventory): add standalone MockMvc unit tests for InventoryCountRestController",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5930",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 3,
+      "created_at": "2026-12-29T13:18:52Z",
+      "updated_at": "2026-12-30T15:18:26Z",
+      "language": null
+    },
+    {
+      "org": "PEcAn Project",
+      "github": "PecanProject/pecan",
+      "logo": "https://avatars.githubusercontent.com/PecanProject",
+      "title": "Fix tidyverse \"no visible binding for global variable\" notes",
+      "url": "https://github.com/PecanProject/pecan/issues/2758",
+      "repo": "PecanProject/pecan",
+      "labels": [
+        "Priority: 01 - Low",
+        "good first issue",
+        "Topic: CRAN"
+      ],
+      "comments": 24,
+      "created_at": "2020-12-17T22:18:43Z",
+      "updated_at": "2026-12-30T14:17:14Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "UI/UX: PartDesign Subtractive features should show subtractive symbols in the Task panel",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/17484",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Part Design",
+        "Topic: User Interface",
+        "Good first issue"
+      ],
+      "comments": 2,
+      "created_at": "2024-10-25T13:52:10Z",
+      "updated_at": "2026-12-30T14:15:47Z",
+      "language": null
+    },
+    {
+      "org": "The OpenROAD Initiative",
+      "github": "The-OpenROAD-Project/OpenROAD",
+      "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
+      "title": "Create an IP Checker Utility",
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD/issues/4872",
+      "repo": "The-OpenROAD-Project/OpenROAD",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 41,
+      "created_at": "2024-03-29T23:08:40Z",
+      "updated_at": "2026-12-30T13:50:43Z",
       "language": null
     },
     {
@@ -41,44 +208,6 @@
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for translation-submitter from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26842",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Medium"
-      ],
-      "comments": 71,
-      "created_at": "2026-07-19T16:11:56Z",
-      "updated_at": "2026-12-30T07:32:38Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Use Dev mode storage services for storing the profile image in preferences page in DEV mode",
-      "url": "https://github.com/oppia/oppia/issues/19737",
-      "repo": "oppia/oppia",
-      "labels": [
-        "full-stack",
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Low",
-        "EUJ RU.1"
-      ],
-      "comments": 34,
-      "created_at": "2024-02-13T10:09:05Z",
-      "updated_at": "2026-12-30T07:05:50Z",
-      "language": null
-    },
-    {
       "org": "OpenELIS Global",
       "github": "DIGI-UW/OpenELIS-Global-2",
       "logo": "https://avatars.githubusercontent.com/DIGI-UW",
@@ -91,23 +220,6 @@
       "comments": 3,
       "created_at": "2026-12-29T13:18:07Z",
       "updated_at": "2026-12-30T06:46:34Z",
-      "language": null
-    },
-    {
-      "org": "checkstyle",
-      "github": "checkstyle/checkstyle",
-      "logo": "https://avatars.githubusercontent.com/checkstyle",
-      "title": "Replace multi-line string concatenations with text blocks for better readability",
-      "url": "https://github.com/checkstyle/checkstyle/issues/21417",
-      "repo": "checkstyle/checkstyle",
-      "labels": [
-        "approved",
-        "miscellaneous",
-        "good first issue"
-      ],
-      "comments": 189,
-      "created_at": "2026-08-31T18:15:21Z",
-      "updated_at": "2026-12-30T05:22:53Z",
       "language": null
     },
     {
@@ -209,21 +321,6 @@
       "language": null
     },
     {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "chore(calculated-value): remove leftover debug console.log calls in CalculatedValueForm.tsx",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5933",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 4,
-      "created_at": "2026-12-29T13:18:58Z",
-      "updated_at": "2026-12-29T18:45:05Z",
-      "language": null
-    },
-    {
       "org": "Graphite",
       "github": "GraphiteEditor/Graphite",
       "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
@@ -309,22 +406,6 @@
       "comments": 48,
       "created_at": "2023-02-16T21:39:59Z",
       "updated_at": "2026-12-29T12:45:46Z",
-      "language": null
-    },
-    {
-      "org": "Kiwix",
-      "github": "kiwix/kiwix-android",
-      "logo": "https://avatars.githubusercontent.com/kiwix",
-      "title": "Denying notification permission twice on Read Aloud freezes the app in an infinite loop and crashes the app",
-      "url": "https://github.com/kiwix/kiwix-android/issues/5462",
-      "repo": "kiwix/kiwix-android",
-      "labels": [
-        "bug",
-        "good first issue"
-      ],
-      "comments": 1,
-      "created_at": "2026-12-26T11:36:54Z",
-      "updated_at": "2026-12-29T10:55:15Z",
       "language": null
     },
     {
@@ -632,24 +713,6 @@
       "language": null
     },
     {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Migrate to using Qt PDF library since current PDF import loads as image (and not as a real document)",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/14520",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Core",
-        "Good first issue",
-        "Type: Has workaround",
-        "File format: PDF"
-      ],
-      "comments": 25,
-      "created_at": "2024-06-05T15:55:55Z",
-      "updated_at": "2026-12-27T16:24:17Z",
-      "language": null
-    },
-    {
       "org": "Internet Archive",
       "github": "internetarchive/openlibrary",
       "logo": "https://avatars.githubusercontent.com/internetarchive",
@@ -770,22 +833,6 @@
       "language": null
     },
     {
-      "org": "LLVM Compiler Infrastructure",
-      "github": "llvm/llvm-project",
-      "logo": "https://avatars.githubusercontent.com/llvm",
-      "title": "[clang] Redundant elaborated-type keyword leaks into printed type names (aka, PrintingPolicy::SuppressTagKeyword ignored)",
-      "url": "https://github.com/llvm/llvm-project/issues/219679",
-      "repo": "llvm/llvm-project",
-      "labels": [
-        "good first issue",
-        "clang:frontend"
-      ],
-      "comments": 15,
-      "created_at": "2026-08-29T13:07:42Z",
-      "updated_at": "2026-12-26T15:45:09Z",
-      "language": null
-    },
-    {
       "org": "CircuitVerse.org",
       "github": "CircuitVerse/CircuitVerse",
       "logo": "https://avatars.githubusercontent.com/CircuitVerse",
@@ -868,21 +915,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/16453",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 6,
-      "created_at": "2026-11-02T00:11:34Z",
-      "updated_at": "2026-12-24T10:40:56Z",
-      "language": null
-    },
-    {
       "org": "Internet Archive",
       "github": "internetarchive/openlibrary",
       "logo": "https://avatars.githubusercontent.com/internetarchive",
@@ -957,23 +989,6 @@
       "comments": 21,
       "created_at": "2020-04-16T07:07:18Z",
       "updated_at": "2026-12-21T15:14:59Z",
-      "language": null
-    },
-    {
-      "org": "PEcAn Project",
-      "github": "PecanProject/pecan",
-      "logo": "https://avatars.githubusercontent.com/PecanProject",
-      "title": "Fix tidyverse \"no visible binding for global variable\" notes",
-      "url": "https://github.com/PecanProject/pecan/issues/2758",
-      "repo": "PecanProject/pecan",
-      "labels": [
-        "Priority: 01 - Low",
-        "good first issue",
-        "Topic: CRAN"
-      ],
-      "comments": 23,
-      "created_at": "2020-12-17T22:18:43Z",
-      "updated_at": "2026-12-21T14:29:41Z",
       "language": null
     },
     {
@@ -1323,22 +1338,6 @@
       "comments": 4,
       "created_at": "2015-08-25T19:25:50Z",
       "updated_at": "2026-12-10T05:35:13Z",
-      "language": null
-    },
-    {
-      "org": "The OpenROAD Initiative",
-      "github": "The-OpenROAD-Project/OpenROAD",
-      "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
-      "title": "Create an IP Checker Utility",
-      "url": "https://github.com/The-OpenROAD-Project/OpenROAD/issues/4872",
-      "repo": "The-OpenROAD-Project/OpenROAD",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 40,
-      "created_at": "2024-03-29T23:08:40Z",
-      "updated_at": "2026-12-09T08:22:43Z",
       "language": null
     },
     {
