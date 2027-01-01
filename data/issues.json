@@ -1,61 +1,123 @@
 {
-  "updated_at": "2026-12-31T10:04:26.220Z",
+  "updated_at": "2027-01-01T10:35:29.809Z",
   "source_org_count": 183,
   "checked_org_count": 183,
-  "total_issues": 124,
+  "total_issues": 123,
   "issues": [
     {
-      "org": "checkstyle",
-      "github": "checkstyle/checkstyle",
-      "logo": "https://avatars.githubusercontent.com/checkstyle",
-      "title": "Replace multi-line string concatenations with text blocks for better readability",
-      "url": "https://github.com/checkstyle/checkstyle/issues/21417",
-      "repo": "checkstyle/checkstyle",
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h",
+      "url": "https://github.com/stdlib-js/stdlib/issues/18129",
+      "repo": "stdlib-js/stdlib",
       "labels": [
-        "approved",
-        "miscellaneous",
-        "good first issue"
+        "Good First Issue"
       ],
-      "comments": 193,
-      "created_at": "2026-08-31T18:15:21Z",
-      "updated_at": "2026-12-31T09:57:03Z",
+      "comments": 4,
+      "created_at": "2027-01-01T02:14:15Z",
+      "updated_at": "2027-01-01T07:52:55Z",
       "language": null
     },
     {
       "org": "Oppia Foundation",
       "github": "oppia/oppia",
       "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Add tests to fully cover all branches of the backend code.",
-      "url": "https://github.com/oppia/oppia/issues/21308",
+      "title": "[Feature Request]: Migrate acceptance tests for logged-out-user from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26833",
       "repo": "oppia/oppia",
       "labels": [
         "good first issue",
         "enhancement",
         "Impact: Medium",
-        "Work: Low"
+        "Work: Medium"
       ],
-      "comments": 325,
-      "created_at": "2024-11-20T12:43:35Z",
-      "updated_at": "2026-12-31T09:26:54Z",
+      "comments": 88,
+      "created_at": "2026-07-19T16:01:51Z",
+      "updated_at": "2027-01-01T06:54:22Z",
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement missing domain objects with full `validate()` function.",
-      "url": "https://github.com/oppia/oppia/issues/21970",
-      "repo": "oppia/oppia",
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: http://www.moshier.net/#Cephes",
+      "url": "https://github.com/stdlib-js/stdlib/issues/18128",
+      "repo": "stdlib-js/stdlib",
       "labels": [
-        "backend",
-        "good first issue",
-        "enhancement",
-        "Impact: Medium",
-        "Work: Low"
+        "Good First Issue"
       ],
-      "comments": 427,
-      "created_at": "2025-02-21T13:47:28Z",
-      "updated_at": "2026-12-31T08:05:39Z",
+      "comments": 3,
+      "created_at": "2027-01-01T02:14:07Z",
+      "updated_at": "2027-01-01T03:39:16Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/contributing/using_ai_tools.md",
+      "url": "https://github.com/stdlib-js/stdlib/issues/18127",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 1,
+      "created_at": "2027-01-01T02:14:01Z",
+      "updated_at": "2027-01-01T02:14:10Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "XAP: add missing opcodes",
+      "url": "https://github.com/rizinorg/rizin/issues/4661",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "good first issue",
+        "disassembly",
+        "RzAsm-Disassembler"
+      ],
+      "comments": 6,
+      "created_at": "2024-10-03T17:55:39Z",
+      "updated_at": "2026-12-31T22:20:07Z",
+      "language": null
+    },
+    {
+      "org": "preCICE",
+      "github": "precice/precice",
+      "logo": "https://avatars.githubusercontent.com/precice",
+      "title": "Add checks for duplicate vertexIDs in API calls",
+      "url": "https://github.com/precice/precice/issues/462",
+      "repo": "precice/precice",
+      "labels": [
+        "usability",
+        "good first issue",
+        "configuration",
+        "low priority"
+      ],
+      "comments": 2,
+      "created_at": "2019-07-19T14:08:48Z",
+      "updated_at": "2026-12-31T21:04:34Z",
+      "language": null
+    },
+    {
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "UI: Confusing and hard to find Tree View settings.",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/15978",
+      "repo": "FreeCAD/FreeCAD",
+      "labels": [
+        "Mod: Core",
+        "Topic: User Interface",
+        "Good first issue",
+        "Topic: Preferences"
+      ],
+      "comments": 3,
+      "created_at": "2024-08-20T17:24:09Z",
+      "updated_at": "2026-12-31T20:18:13Z",
       "language": null
     },
     {
@@ -71,9 +133,143 @@
         "Impact: High",
         "Work: Medium"
       ],
-      "comments": 223,
+      "comments": 228,
       "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-12-31T08:05:36Z",
+      "updated_at": "2026-12-31T18:18:35Z",
+      "language": null
+    },
+    {
+      "org": "Graphite",
+      "github": "GraphiteEditor/Graphite",
+      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
+      "title": "Line tool needs Ctrl to lock angle only after drag has begun",
+      "url": "https://github.com/GraphiteEditor/Graphite/issues/3771",
+      "repo": "GraphiteEditor/Graphite",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-02-16T02:55:20Z",
+      "updated_at": "2026-12-31T15:08:39Z",
+      "language": null
+    },
+    {
+      "org": "ArduPilot",
+      "github": "ArduPilot/ardupilot",
+      "logo": "https://avatars.githubusercontent.com/ArduPilot",
+      "title": "Modify autotest to notify Discord when run is complete",
+      "url": "https://github.com/ArduPilot/ardupilot/issues/14438",
+      "repo": "ArduPilot/ardupilot",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 5,
+      "created_at": "2020-05-24T02:28:05Z",
+      "updated_at": "2026-12-31T14:39:14Z",
+      "language": null
+    },
+    {
+      "org": "checkstyle",
+      "github": "checkstyle/checkstyle",
+      "logo": "https://avatars.githubusercontent.com/checkstyle",
+      "title": "Replace multi-line string concatenations with text blocks for better readability",
+      "url": "https://github.com/checkstyle/checkstyle/issues/21417",
+      "repo": "checkstyle/checkstyle",
+      "labels": [
+        "approved",
+        "miscellaneous",
+        "good first issue"
+      ],
+      "comments": 195,
+      "created_at": "2026-08-31T18:15:21Z",
+      "updated_at": "2026-12-31T14:20:15Z",
+      "language": null
+    },
+    {
+      "org": "The OpenROAD Initiative",
+      "github": "The-OpenROAD-Project/OpenROAD",
+      "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
+      "title": "Create an IP Checker Utility",
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD/issues/4872",
+      "repo": "The-OpenROAD-Project/OpenROAD",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 42,
+      "created_at": "2024-03-29T23:08:40Z",
+      "updated_at": "2026-12-31T12:56:27Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "Support for CDEX (Compact DEX) and VEX (Verified DEX)",
+      "url": "https://github.com/rizinorg/rizin/issues/3156",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "RzBin",
+        "high-priority",
+        "DEX"
+      ],
+      "comments": 1,
+      "created_at": "2022-11-04T03:40:08Z",
+      "updated_at": "2026-12-31T12:08:57Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
+      "url": "https://github.com/oppia/oppia/issues/26736",
+      "repo": "oppia/oppia",
+      "labels": [
+        "good first issue",
+        "Impact: Medium",
+        "Work: Low"
+      ],
+      "comments": 108,
+      "created_at": "2026-07-12T06:17:23Z",
+      "updated_at": "2026-12-31T11:07:43Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Cross check that all licenses on https://www.openhub.net/licenses are properly detected",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/852",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "help wanted",
+        "license scan",
+        "new and improved data",
+        "easy",
+        "good first issue"
+      ],
+      "comments": 21,
+      "created_at": "2017-11-22T11:55:57Z",
+      "updated_at": "2026-12-31T10:59:05Z",
+      "language": null
+    },
+    {
+      "org": "AnkiDroid",
+      "github": "ankidroid/Anki-Android",
+      "logo": "https://avatars.githubusercontent.com/ankidroid",
+      "title": "Cleanup edge to edge deprecations",
+      "url": "https://github.com/ankidroid/Anki-Android/issues/21780",
+      "repo": "ankidroid/Anki-Android",
+      "labels": [
+        "Good First Issue",
+        "Deprecation"
+      ],
+      "comments": 11,
+      "created_at": "2026-09-07T22:00:19Z",
+      "updated_at": "2026-12-31T10:25:44Z",
       "language": null
     },
     {
@@ -107,21 +303,6 @@
       "comments": 10,
       "created_at": "2022-01-19T08:32:15Z",
       "updated_at": "2026-12-30T20:07:39Z",
-      "language": null
-    },
-    {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/misc/built_in_math_bugs.md",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17026",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 5,
-      "created_at": "2026-12-01T02:18:24Z",
-      "updated_at": "2026-12-30T17:18:42Z",
       "language": null
     },
     {
@@ -171,22 +352,6 @@
       "comments": 2,
       "created_at": "2024-10-25T13:52:10Z",
       "updated_at": "2026-12-30T14:15:47Z",
-      "language": null
-    },
-    {
-      "org": "The OpenROAD Initiative",
-      "github": "The-OpenROAD-Project/OpenROAD",
-      "logo": "https://avatars.githubusercontent.com/The-OpenROAD-Project",
-      "title": "Create an IP Checker Utility",
-      "url": "https://github.com/The-OpenROAD-Project/OpenROAD/issues/4872",
-      "repo": "The-OpenROAD-Project/OpenROAD",
-      "labels": [
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 41,
-      "created_at": "2024-03-29T23:08:40Z",
-      "updated_at": "2026-12-30T13:50:43Z",
       "language": null
     },
     {
@@ -318,24 +483,6 @@
       "comments": 2,
       "created_at": "2025-03-30T01:20:47Z",
       "updated_at": "2026-12-29T23:39:44Z",
-      "language": null
-    },
-    {
-      "org": "Graphite",
-      "github": "GraphiteEditor/Graphite",
-      "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
-      "title": "JS debugging: dragging the increment mode number field sometimes jumps at the start",
-      "url": "https://github.com/GraphiteEditor/Graphite/issues/2807",
-      "repo": "GraphiteEditor/Graphite",
-      "labels": [
-        "Help Wanted",
-        "Good First Issue",
-        "Web",
-        "Paper Cut"
-      ],
-      "comments": 5,
-      "created_at": "2025-06-30T22:23:16Z",
-      "updated_at": "2026-12-29T16:21:06Z",
       "language": null
     },
     {
@@ -478,28 +625,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "[RFC]: Improve zero-dimensional ndarray creation in tests and examples",
-      "url": "https://github.com/stdlib-js/stdlib/issues/16654",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "RFC",
-        "Documentation",
-        "difficulty: 1",
-        "Accepted",
-        "Good First Issue",
-        "Tracking Issue",
-        "JavaScript",
-        "Modernization"
-      ],
-      "comments": 6,
-      "created_at": "2026-11-16T08:07:10Z",
-      "updated_at": "2026-12-28T20:37:33Z",
-      "language": null
-    },
-    {
       "org": "rocket.chat",
       "github": "RocketChat/Rocket.Chat",
       "logo": "https://avatars.githubusercontent.com/RocketChat",
@@ -589,21 +714,6 @@
       "language": null
     },
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix JavaScript lint errors",
-      "url": "https://github.com/stdlib-js/stdlib/issues/17883",
-      "repo": "stdlib-js/stdlib",
-      "labels": [
-        "Good First Issue"
-      ],
-      "comments": 5,
-      "created_at": "2026-12-24T00:09:22Z",
-      "updated_at": "2026-12-28T12:11:00Z",
-      "language": null
-    },
-    {
       "org": "AboutCode",
       "github": "aboutcode-org/scancode-toolkit",
       "logo": "https://avatars.githubusercontent.com/aboutcode-org",
@@ -617,23 +727,6 @@
       "comments": 2,
       "created_at": "2025-05-29T15:14:28Z",
       "updated_at": "2026-12-28T09:00:56Z",
-      "language": null
-    },
-    {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Consider adding new documentation_url to Package model",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4092",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "package scan",
-        "new and improved data",
-        "good first issue"
-      ],
-      "comments": 4,
-      "created_at": "2025-01-14T11:12:55Z",
-      "updated_at": "2026-12-28T08:09:58Z",
       "language": null
     },
     {
@@ -690,26 +783,6 @@
       "comments": 12,
       "created_at": "2023-09-29T21:17:17Z",
       "updated_at": "2026-12-27T16:31:49Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Packaging: Build fails with LTO",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/13173",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Packaging/building",
-        "Good first issue",
-        "Status: Confirmed",
-        "Help wanted",
-        "Status: Solution proposed",
-        "no-auto-close"
-      ],
-      "comments": 16,
-      "created_at": "2024-03-27T00:32:06Z",
-      "updated_at": "2026-12-27T16:26:57Z",
       "language": null
     },
     {
@@ -818,21 +891,6 @@
       "language": null
     },
     {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "Move Banned keyword feature from cutter to Rizin",
-      "url": "https://github.com/rizinorg/rizin/issues/3170",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 2,
-      "created_at": "2022-11-07T17:29:07Z",
-      "updated_at": "2026-12-26T21:31:29Z",
-      "language": null
-    },
-    {
       "org": "CircuitVerse.org",
       "github": "CircuitVerse/CircuitVerse",
       "logo": "https://avatars.githubusercontent.com/CircuitVerse",
@@ -863,23 +921,6 @@
       "comments": 4,
       "created_at": "2026-11-21T03:22:28Z",
       "updated_at": "2026-12-25T20:24:56Z",
-      "language": null
-    },
-    {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "Gadget Search: The printed bytes length should be limited by an evar",
-      "url": "https://github.com/rizinorg/rizin/issues/6359",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "good first issue",
-        "config",
-        "ROP"
-      ],
-      "comments": 1,
-      "created_at": "2026-05-15T20:08:03Z",
-      "updated_at": "2026-12-25T17:21:55Z",
       "language": null
     },
     {
@@ -1208,22 +1249,6 @@
       "language": null
     },
     {
-      "org": "AnkiDroid",
-      "github": "ankidroid/Anki-Android",
-      "logo": "https://avatars.githubusercontent.com/ankidroid",
-      "title": "Cleanup edge to edge deprecations",
-      "url": "https://github.com/ankidroid/Anki-Android/issues/21780",
-      "repo": "ankidroid/Anki-Android",
-      "labels": [
-        "Good First Issue",
-        "Deprecation"
-      ],
-      "comments": 10,
-      "created_at": "2026-09-07T22:00:19Z",
-      "updated_at": "2026-12-17T04:39:44Z",
-      "language": null
-    },
-    {
       "org": "AFLplusplus",
       "github": "AFLplusplus/AFLplusplus",
       "logo": "https://avatars.githubusercontent.com/AFLplusplus",
@@ -1338,22 +1363,6 @@
       "comments": 4,
       "created_at": "2015-08-25T19:25:50Z",
       "updated_at": "2026-12-10T05:35:13Z",
-      "language": null
-    },
-    {
-      "org": "ArduPilot",
-      "github": "ArduPilot/ardupilot",
-      "logo": "https://avatars.githubusercontent.com/ArduPilot",
-      "title": "Sub: Vaccuum testing mode with RGB feedback",
-      "url": "https://github.com/ArduPilot/ardupilot/issues/9828",
-      "repo": "ArduPilot/ardupilot",
-      "labels": [
-        "Sub",
-        "good first issue"
-      ],
-      "comments": 6,
-      "created_at": "2018-11-15T14:34:06Z",
-      "updated_at": "2026-12-07T07:00:44Z",
       "language": null
     },
     {
@@ -1892,23 +1901,6 @@
       "language": null
     },
     {
-      "org": "preCICE",
-      "github": "precice/precice",
-      "logo": "https://avatars.githubusercontent.com/precice",
-      "title": "Simple performance regression tests",
-      "url": "https://github.com/precice/precice/issues/1749",
-      "repo": "precice/precice",
-      "labels": [
-        "thesis",
-        "good first issue",
-        "low priority"
-      ],
-      "comments": 11,
-      "created_at": "2023-07-27T13:32:27Z",
-      "updated_at": "2026-06-17T07:32:35Z",
-      "language": null
-    },
-    {
       "org": "SageMath",
       "github": "sagemath/sage",
       "logo": "https://avatars.githubusercontent.com/sagemath",
@@ -2137,22 +2129,6 @@
       "comments": 8,
       "created_at": "2019-12-22T19:47:12Z",
       "updated_at": "2026-02-07T17:59:27Z",
-      "language": null
-    },
-    {
-      "org": "LibreHealth",
-      "github": "LibreHealthIO/lh-ehr",
-      "logo": "https://avatars.githubusercontent.com/LibreHealthIO",
-      "title": "“Print selected statement” displays a list of patients.",
-      "url": "https://github.com/LibreHealthIO/lh-ehr/issues/1458",
-      "repo": "LibreHealthIO/lh-ehr",
-      "labels": [
-        "good first issue",
-        "outreachy"
-      ],
-      "comments": 7,
-      "created_at": "2019-03-21T15:34:36Z",
-      "updated_at": "2025-12-31T16:20:31Z",
       "language": null
     }
   ]

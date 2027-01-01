@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-31T10:04:26.269Z",
-  "totalIssues": 124,
-  "totalOrgs": 55,
-  "totalLabels": 192,
+  "generatedAt": "2027-01-01T10:35:29.854Z",
+  "totalIssues": 123,
+  "totalOrgs": 54,
+  "totalLabels": 184,
   "topOrganizations": [
-    "checkstyle",
-    "Oppia Foundation",
-    "LLVM Compiler Infrastructure",
-    "MetaCall",
     "stdlib",
-    "OpenELIS Global",
-    "PEcAn Project",
+    "Oppia Foundation",
+    "Rizin",
+    "preCICE",
     "FreeCAD",
+    "Graphite",
+    "ArduPilot",
+    "checkstyle",
     "The OpenROAD Initiative",
-    "Internet Archive"
+    "AboutCode"
   ]
 }
