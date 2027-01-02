@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2027-01-01T10:35:29.854Z",
+  "generatedAt": "2027-01-02T09:50:22.044Z",
   "totalIssues": 123,
   "totalOrgs": 54,
-  "totalLabels": 184,
+  "totalLabels": 183,
   "topOrganizations": [
-    "stdlib",
-    "Oppia Foundation",
-    "Rizin",
-    "preCICE",
     "FreeCAD",
-    "Graphite",
-    "ArduPilot",
+    "Oppia Foundation",
+    "Open Food Facts",
+    "Internet Archive",
+    "AboutCode",
+    "Rizin",
+    "Submitty",
+    "OpenELIS Global",
     "checkstyle",
-    "The OpenROAD Initiative",
-    "AboutCode"
+    "stdlib"
   ]
 }

@@ -1,22 +1,59 @@
 {
-  "updated_at": "2027-01-01T10:35:29.809Z",
+  "updated_at": "2027-01-02T09:50:21.992Z",
   "source_org_count": 183,
   "checked_org_count": 183,
   "total_issues": 123,
   "issues": [
     {
-      "org": "stdlib",
-      "github": "stdlib-js/stdlib",
-      "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h",
-      "url": "https://github.com/stdlib-js/stdlib/issues/18129",
-      "repo": "stdlib-js/stdlib",
+      "org": "FreeCAD",
+      "github": "FreeCAD/FreeCAD",
+      "logo": "https://avatars.githubusercontent.com/FreeCAD",
+      "title": "[Feature] Safe Mode: Explicity invoke FreeCAD in auto-log mode for troubleshooting and triage",
+      "url": "https://github.com/FreeCAD/FreeCAD/issues/17617",
+      "repo": "FreeCAD/FreeCAD",
       "labels": [
-        "Good First Issue"
+        "Mod: Core",
+        "Good first issue",
+        "Help wanted"
       ],
-      "comments": 4,
-      "created_at": "2027-01-01T02:14:15Z",
-      "updated_at": "2027-01-01T07:52:55Z",
+      "comments": 1,
+      "created_at": "2024-11-02T11:18:38Z",
+      "updated_at": "2027-01-02T09:26:48Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "Sharing Links component throw error in business logic if used in the wrong place",
+      "url": "https://github.com/oppia/oppia/issues/13122",
+      "repo": "oppia/oppia",
+      "labels": [
+        "frontend",
+        "good first issue",
+        "Work: Low",
+        "EUJ LO.5"
+      ],
+      "comments": 3,
+      "created_at": "2021-06-18T01:52:35Z",
+      "updated_at": "2027-01-02T09:14:08Z",
+      "language": null
+    },
+    {
+      "org": "Oppia Foundation",
+      "github": "oppia/oppia",
+      "logo": "https://avatars.githubusercontent.com/oppia",
+      "title": "[BUG]: Auto-save triggers when clicking outside textarea without making changes",
+      "url": "https://github.com/oppia/oppia/issues/18206",
+      "repo": "oppia/oppia",
+      "labels": [
+        "frontend",
+        "good first issue",
+        "EUJ RU.1"
+      ],
+      "comments": 1,
+      "created_at": "2023-05-09T11:03:29Z",
+      "updated_at": "2027-01-02T09:09:54Z",
       "language": null
     },
     {
@@ -32,9 +69,239 @@
         "Impact: Medium",
         "Work: Medium"
       ],
-      "comments": 88,
+      "comments": 90,
       "created_at": "2026-07-19T16:01:51Z",
-      "updated_at": "2027-01-01T06:54:22Z",
+      "updated_at": "2027-01-02T08:57:22Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "There is no way to tell that the country will be auto-added if you upload from es.pro.off.org",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/3595",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "⏲️ 5 minute fix",
+        "good first issue",
+        "Fixed ?",
+        "🏭 Producers Platform",
+        "needs more info"
+      ],
+      "comments": 5,
+      "created_at": "2020-06-11T08:49:03Z",
+      "updated_at": "2027-01-02T08:40:20Z",
+      "language": null
+    },
+    {
+      "org": "Internet Archive",
+      "github": "internetarchive/openlibrary",
+      "logo": "https://avatars.githubusercontent.com/internetarchive",
+      "title": "Restore the deleted tag-system pages into docs/tags/ (#13835)",
+      "url": "https://github.com/internetarchive/openlibrary/issues/13847",
+      "repo": "internetarchive/openlibrary",
+      "labels": [
+        "Good First Issue",
+        "Type: Subtask of Epic",
+        "Affects: Documentation",
+        "Theme: Development",
+        "Needs: Help",
+        "Lead: @mekarpeles",
+        "Needs: Response"
+      ],
+      "comments": 7,
+      "created_at": "2026-10-08T00:53:11Z",
+      "updated_at": "2027-01-02T08:32:45Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "Add the search term in the result page",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/5172",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "🔎  Search",
+        "good first issue",
+        "Template::Toolkit",
+        "🔎 Advanced Search",
+        "⏰ Stale"
+      ],
+      "comments": 9,
+      "created_at": "2021-04-24T09:08:36Z",
+      "updated_at": "2027-01-02T08:23:27Z",
+      "language": null
+    },
+    {
+      "org": "Open Food Facts",
+      "github": "openfoodfacts/openfoodfacts-server",
+      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
+      "title": "Those strings should be made translatable with placeholders",
+      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/6687",
+      "repo": "openfoodfacts/openfoodfacts-server",
+      "labels": [
+        "good first issue",
+        "Template::Toolkit",
+        "Translations",
+        "⏰ Stale",
+        "✅ Task"
+      ],
+      "comments": 5,
+      "created_at": "2022-04-25T11:28:36Z",
+      "updated_at": "2027-01-02T08:09:33Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Support Bazel modules",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4123",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "easy",
+        "good first issue",
+        "package-formats"
+      ],
+      "comments": 6,
+      "created_at": "2025-01-27T13:07:53Z",
+      "updated_at": "2027-01-02T07:39:42Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Author not detected in C++ file",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4229",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "bug",
+        "copyright scan",
+        "easy",
+        "good first issue"
+      ],
+      "comments": 8,
+      "created_at": "2025-04-08T10:04:30Z",
+      "updated_at": "2027-01-02T07:38:59Z",
+      "language": null
+    },
+    {
+      "org": "AboutCode",
+      "github": "aboutcode-org/scancode-toolkit",
+      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
+      "title": "Support `pylock.toml`",
+      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4638",
+      "repo": "aboutcode-org/scancode-toolkit",
+      "labels": [
+        "package scan",
+        "good first issue",
+        "package-formats"
+      ],
+      "comments": 11,
+      "created_at": "2025-12-15T08:04:44Z",
+      "updated_at": "2027-01-02T07:38:11Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "Visual preview for the `graph.*` variables changes in `Ve` mode",
+      "url": "https://github.com/rizinorg/rizin/issues/295",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "visual"
+      ],
+      "comments": 1,
+      "created_at": "2021-01-04T08:52:16Z",
+      "updated_at": "2027-01-02T02:10:44Z",
+      "language": null
+    },
+    {
+      "org": "Rizin",
+      "github": "rizinorg/rizin",
+      "logo": "https://avatars.githubusercontent.com/rizinorg",
+      "title": "Missing popular hashing/checksum algorithms in `rz-hash`",
+      "url": "https://github.com/rizinorg/rizin/issues/5846",
+      "repo": "rizinorg/rizin",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "test-required",
+        "rz-hash",
+        "RzHash"
+      ],
+      "comments": 14,
+      "created_at": "2026-01-28T15:59:35Z",
+      "updated_at": "2027-01-01T20:07:23Z",
+      "language": null
+    },
+    {
+      "org": "Submitty",
+      "github": "Submitty/Submitty",
+      "logo": "https://avatars.githubusercontent.com/Submitty",
+      "title": "overridden grade button color",
+      "url": "https://github.com/Submitty/Submitty/issues/13320",
+      "repo": "Submitty/Submitty",
+      "labels": [
+        "bug",
+        "TA Grading / TA UI",
+        "good first issue"
+      ],
+      "comments": 8,
+      "created_at": "2026-09-10T06:51:21Z",
+      "updated_at": "2027-01-01T17:12:58Z",
+      "language": null
+    },
+    {
+      "org": "OpenELIS Global",
+      "github": "DIGI-UW/OpenELIS-Global-2",
+      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
+      "title": "test(inventory): add standalone MockMvc unit tests for InventoryCountRestController",
+      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5930",
+      "repo": "DIGI-UW/OpenELIS-Global-2",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 4,
+      "created_at": "2026-12-29T13:18:52Z",
+      "updated_at": "2027-01-01T15:39:08Z",
+      "language": null
+    },
+    {
+      "org": "checkstyle",
+      "github": "checkstyle/checkstyle",
+      "logo": "https://avatars.githubusercontent.com/checkstyle",
+      "title": "Replace multi-line string concatenations with text blocks for better readability",
+      "url": "https://github.com/checkstyle/checkstyle/issues/21417",
+      "repo": "checkstyle/checkstyle",
+      "labels": [
+        "approved",
+        "miscellaneous",
+        "good first issue"
+      ],
+      "comments": 196,
+      "created_at": "2026-08-31T18:15:21Z",
+      "updated_at": "2027-01-01T11:40:20Z",
+      "language": null
+    },
+    {
+      "org": "stdlib",
+      "github": "stdlib-js/stdlib",
+      "logo": "https://avatars.githubusercontent.com/stdlib-js",
+      "title": "Fix broken Markdown link: https://heritage.ecoledesponts.fr/ark:/12148/btv1b10484829h",
+      "url": "https://github.com/stdlib-js/stdlib/issues/18129",
+      "repo": "stdlib-js/stdlib",
+      "labels": [
+        "Good First Issue"
+      ],
+      "comments": 5,
+      "created_at": "2027-01-01T02:14:15Z",
+      "updated_at": "2027-01-01T10:47:31Z",
       "language": null
     },
     {
@@ -47,41 +314,24 @@
       "labels": [
         "Good First Issue"
       ],
-      "comments": 3,
+      "comments": 4,
       "created_at": "2027-01-01T02:14:07Z",
-      "updated_at": "2027-01-01T03:39:16Z",
+      "updated_at": "2027-01-01T10:43:56Z",
       "language": null
     },
     {
       "org": "stdlib",
       "github": "stdlib-js/stdlib",
       "logo": "https://avatars.githubusercontent.com/stdlib-js",
-      "title": "Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/contributing/using_ai_tools.md",
-      "url": "https://github.com/stdlib-js/stdlib/issues/18127",
+      "title": "Fix JavaScript lint errors",
+      "url": "https://github.com/stdlib-js/stdlib/issues/18125",
       "repo": "stdlib-js/stdlib",
       "labels": [
         "Good First Issue"
       ],
-      "comments": 1,
-      "created_at": "2027-01-01T02:14:01Z",
-      "updated_at": "2027-01-01T02:14:10Z",
-      "language": null
-    },
-    {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "XAP: add missing opcodes",
-      "url": "https://github.com/rizinorg/rizin/issues/4661",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "good first issue",
-        "disassembly",
-        "RzAsm-Disassembler"
-      ],
-      "comments": 6,
-      "created_at": "2024-10-03T17:55:39Z",
-      "updated_at": "2026-12-31T22:20:07Z",
+      "comments": 4,
+      "created_at": "2027-01-01T00:11:25Z",
+      "updated_at": "2027-01-01T01:08:56Z",
       "language": null
     },
     {
@@ -121,24 +371,6 @@
       "language": null
     },
     {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "Implement validation job for prod models inheriting from base models",
-      "url": "https://github.com/oppia/oppia/issues/21869",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "enhancement",
-        "Impact: High",
-        "Work: Medium"
-      ],
-      "comments": 228,
-      "created_at": "2025-02-06T18:01:49Z",
-      "updated_at": "2026-12-31T18:18:35Z",
-      "language": null
-    },
-    {
       "org": "Graphite",
       "github": "GraphiteEditor/Graphite",
       "logo": "https://avatars.githubusercontent.com/GraphiteEditor",
@@ -166,23 +398,6 @@
       "comments": 5,
       "created_at": "2020-05-24T02:28:05Z",
       "updated_at": "2026-12-31T14:39:14Z",
-      "language": null
-    },
-    {
-      "org": "checkstyle",
-      "github": "checkstyle/checkstyle",
-      "logo": "https://avatars.githubusercontent.com/checkstyle",
-      "title": "Replace multi-line string concatenations with text blocks for better readability",
-      "url": "https://github.com/checkstyle/checkstyle/issues/21417",
-      "repo": "checkstyle/checkstyle",
-      "labels": [
-        "approved",
-        "miscellaneous",
-        "good first issue"
-      ],
-      "comments": 195,
-      "created_at": "2026-08-31T18:15:21Z",
-      "updated_at": "2026-12-31T14:20:15Z",
       "language": null
     },
     {
@@ -218,42 +433,6 @@
       "comments": 1,
       "created_at": "2022-11-04T03:40:08Z",
       "updated_at": "2026-12-31T12:08:57Z",
-      "language": null
-    },
-    {
-      "org": "Oppia Foundation",
-      "github": "oppia/oppia",
-      "logo": "https://avatars.githubusercontent.com/oppia",
-      "title": "[Feature Request]: Migrate acceptance tests for topic-manager from Puppeteer to Playwright",
-      "url": "https://github.com/oppia/oppia/issues/26736",
-      "repo": "oppia/oppia",
-      "labels": [
-        "good first issue",
-        "Impact: Medium",
-        "Work: Low"
-      ],
-      "comments": 108,
-      "created_at": "2026-07-12T06:17:23Z",
-      "updated_at": "2026-12-31T11:07:43Z",
-      "language": null
-    },
-    {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Cross check that all licenses on https://www.openhub.net/licenses are properly detected",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/852",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "help wanted",
-        "license scan",
-        "new and improved data",
-        "easy",
-        "good first issue"
-      ],
-      "comments": 21,
-      "created_at": "2017-11-22T11:55:57Z",
-      "updated_at": "2026-12-31T10:59:05Z",
       "language": null
     },
     {
@@ -303,21 +482,6 @@
       "comments": 10,
       "created_at": "2022-01-19T08:32:15Z",
       "updated_at": "2026-12-30T20:07:39Z",
-      "language": null
-    },
-    {
-      "org": "OpenELIS Global",
-      "github": "DIGI-UW/OpenELIS-Global-2",
-      "logo": "https://avatars.githubusercontent.com/DIGI-UW",
-      "title": "test(inventory): add standalone MockMvc unit tests for InventoryCountRestController",
-      "url": "https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5930",
-      "repo": "DIGI-UW/OpenELIS-Global-2",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 3,
-      "created_at": "2026-12-29T13:18:52Z",
-      "updated_at": "2026-12-30T15:18:26Z",
       "language": null
     },
     {
@@ -486,43 +650,6 @@
       "language": null
     },
     {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Research https://opendev.org/assets/js/licenses.txt",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/2879",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "license scan",
-        "package scan",
-        "easy",
-        "good first issue",
-        "package-formats"
-      ],
-      "comments": 4,
-      "created_at": "2022-02-25T11:56:40Z",
-      "updated_at": "2026-12-29T16:12:20Z",
-      "language": null
-    },
-    {
-      "org": "Rizin",
-      "github": "rizinorg/rizin",
-      "logo": "https://avatars.githubusercontent.com/rizinorg",
-      "title": "Add missing header (`iH`) information to some bin formats",
-      "url": "https://github.com/rizinorg/rizin/issues/5728",
-      "repo": "rizinorg/rizin",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "RzBin",
-        "test-required"
-      ],
-      "comments": 10,
-      "created_at": "2026-01-04T12:15:54Z",
-      "updated_at": "2026-12-29T14:28:46Z",
-      "language": null
-    },
-    {
       "org": "Synfig",
       "github": "synfig/synfig",
       "logo": "https://avatars.githubusercontent.com/synfig",
@@ -677,26 +804,6 @@
       "language": null
     },
     {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "NEW DESIGN - We should try to avoid a blank when JavaScript is disabled",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/7504",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "good first issue",
-        "JavaScript",
-        "CSS",
-        "⏰ Stale",
-        "top navigation",
-        "🎨 New design"
-      ],
-      "comments": 5,
-      "created_at": "2022-10-11T15:37:39Z",
-      "updated_at": "2026-12-28T17:02:28Z",
-      "language": null
-    },
-    {
       "org": "Submitty",
       "github": "Submitty/Submitty",
       "logo": "https://avatars.githubusercontent.com/Submitty",
@@ -714,22 +821,6 @@
       "language": null
     },
     {
-      "org": "AboutCode",
-      "github": "aboutcode-org/scancode-toolkit",
-      "logo": "https://avatars.githubusercontent.com/aboutcode-org",
-      "title": "Support rust makepkg’s .SRCINFO files",
-      "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/4406",
-      "repo": "aboutcode-org/scancode-toolkit",
-      "labels": [
-        "good first issue",
-        "package-formats"
-      ],
-      "comments": 2,
-      "created_at": "2025-05-29T15:14:28Z",
-      "updated_at": "2026-12-28T09:00:56Z",
-      "language": null
-    },
-    {
       "org": "AnkiDroid",
       "github": "ankidroid/Anki-Android",
       "logo": "https://avatars.githubusercontent.com/ankidroid",
@@ -742,47 +833,6 @@
       "comments": 38,
       "created_at": "2026-03-18T12:37:25Z",
       "updated_at": "2026-12-28T07:54:14Z",
-      "language": null
-    },
-    {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "NEW DESIGN: Update tables styles according to Figma mockup",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/7411",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "good first issue",
-        "CSS",
-        "🎨 Design",
-        "Hacktoberfest",
-        "⏰ Stale",
-        "🎨 New design"
-      ],
-      "comments": 8,
-      "created_at": "2022-09-28T11:53:42Z",
-      "updated_at": "2026-12-27T16:45:25Z",
-      "language": null
-    },
-    {
-      "org": "FreeCAD",
-      "github": "FreeCAD/FreeCAD",
-      "logo": "https://avatars.githubusercontent.com/FreeCAD",
-      "title": "Windows: Custom installation path parameter doesn't work during install (issue is in NSIS)",
-      "url": "https://github.com/FreeCAD/FreeCAD/issues/10870",
-      "repo": "FreeCAD/FreeCAD",
-      "labels": [
-        "Mod: Core",
-        "Packaging/building",
-        "Good first issue",
-        "OS: Windows",
-        "Status: Confirmed",
-        "Help wanted",
-        "no-auto-close"
-      ],
-      "comments": 12,
-      "created_at": "2023-09-29T21:17:17Z",
-      "updated_at": "2026-12-27T16:31:49Z",
       "language": null
     },
     {
@@ -907,23 +957,6 @@
       "language": null
     },
     {
-      "org": "Submitty",
-      "github": "Submitty/Submitty",
-      "logo": "https://avatars.githubusercontent.com/Submitty",
-      "title": "\"who got what mark\" + I graded them",
-      "url": "https://github.com/Submitty/Submitty/issues/13671",
-      "repo": "Submitty/Submitty",
-      "labels": [
-        "enhancement / feature request",
-        "TA Grading / TA UI",
-        "good first issue"
-      ],
-      "comments": 4,
-      "created_at": "2026-11-21T03:22:28Z",
-      "updated_at": "2026-12-25T20:24:56Z",
-      "language": null
-    },
-    {
       "org": "FOSSology",
       "github": "fossology/fossology",
       "logo": "https://avatars.githubusercontent.com/fossology",
@@ -953,27 +986,6 @@
       "comments": 4,
       "created_at": "2018-04-26T15:10:29Z",
       "updated_at": "2026-12-24T20:45:33Z",
-      "language": null
-    },
-    {
-      "org": "Internet Archive",
-      "github": "internetarchive/openlibrary",
-      "logo": "https://avatars.githubusercontent.com/internetarchive",
-      "title": "Viewing one of my lists does not show the list title",
-      "url": "https://github.com/internetarchive/openlibrary/issues/10606",
-      "repo": "internetarchive/openlibrary",
-      "labels": [
-        "Theme: Lists",
-        "Priority: 3",
-        "Good First Issue",
-        "Needs: Breakdown",
-        "Lead: @cdrini",
-        "Needs: Response",
-        "Theme: My Books"
-      ],
-      "comments": 8,
-      "created_at": "2025-03-21T19:34:29Z",
-      "updated_at": "2026-12-24T08:34:12Z",
       "language": null
     },
     {
@@ -1174,25 +1186,6 @@
       "comments": 5,
       "created_at": "2016-02-22T20:49:45Z",
       "updated_at": "2026-12-18T16:46:00Z",
-      "language": null
-    },
-    {
-      "org": "Open Food Facts",
-      "github": "openfoodfacts/openfoodfacts-server",
-      "logo": "https://avatars.githubusercontent.com/openfoodfacts",
-      "title": "There is no way to tell that the country will be auto-added if you upload from es.pro.off.org",
-      "url": "https://github.com/openfoodfacts/openfoodfacts-server/issues/3595",
-      "repo": "openfoodfacts/openfoodfacts-server",
-      "labels": [
-        "⏲️ 5 minute fix",
-        "good first issue",
-        "Fixed ?",
-        "🏭 Producers Platform",
-        "needs more info"
-      ],
-      "comments": 4,
-      "created_at": "2020-06-11T08:49:03Z",
-      "updated_at": "2026-12-18T04:06:25Z",
       "language": null
     },
     {
